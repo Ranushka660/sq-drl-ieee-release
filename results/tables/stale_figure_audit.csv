@@ -1,0 +1,33 @@
+stale_or_legacy_figure,reason,corrected_replacement
+72-hours-load-balancing-graph.png,Potentially stale or diagnostic figure; not generated from corrected final tables.,corrected_cumulative_cost_comparison.png or corrected_cost_distribution_comparison.png
+block-diagram.jpg,Non-final-performance figure; verify caption/source before manuscript use.,No direct replacement; verify manually.
+demand_sensitivity_cost.png,Potentially stale or diagnostic figure; not generated from corrected final tables.,corrected_cumulative_cost_comparison.png or corrected_cost_distribution_comparison.png
+demand_sensitivity_cumulative_cost.png,Potentially stale or diagnostic figure; not generated from corrected final tables.,corrected_cumulative_cost_comparison.png or corrected_cost_distribution_comparison.png
+demand_sensitivity_soc.png,Potentially stale or diagnostic figure; not generated from corrected final tables.,corrected_soc_trajectory_comparison.png
+fig6_1_safe_ppo_72h.pdf,Potentially stale or diagnostic figure; not generated from corrected final tables.,No direct replacement; verify manually.
+fig6_1_safe_ppo_72h.png,Potentially stale or diagnostic figure; not generated from corrected final tables.,No direct replacement; verify manually.
+fig6_2_dqn_72h.pdf,Potentially stale or diagnostic figure; not generated from corrected final tables.,No direct replacement; verify manually.
+fig6_2_dqn_72h.png,Potentially stale or diagnostic figure; not generated from corrected final tables.,No direct replacement; verify manually.
+fig6_3_unsafe_ppo_ablation.pdf,Potentially stale or diagnostic figure; not generated from corrected final tables.,No direct replacement; verify manually.
+fig6_3_unsafe_ppo_ablation.png,Potentially stale or diagnostic figure; not generated from corrected final tables.,No direct replacement; verify manually.
+fig6_4_soc_comparison.pdf,Potentially stale or diagnostic figure; not generated from corrected final tables.,corrected_soc_trajectory_comparison.png
+fig6_4_soc_comparison.png,Potentially stale or diagnostic figure; not generated from corrected final tables.,corrected_soc_trajectory_comparison.png
+fig6_5_cost_bar.pdf,Potentially stale or diagnostic figure; not generated from corrected final tables.,corrected_cumulative_cost_comparison.png or corrected_cost_distribution_comparison.png
+fig6_5_cost_bar.png,Potentially stale or diagnostic figure; not generated from corrected final tables.,corrected_cumulative_cost_comparison.png or corrected_cost_distribution_comparison.png
+fig6_6_cumulative_cost.pdf,Potentially stale or diagnostic figure; not generated from corrected final tables.,corrected_cumulative_cost_comparison.png or corrected_cost_distribution_comparison.png
+fig6_6_cumulative_cost.png,Potentially stale or diagnostic figure; not generated from corrected final tables.,corrected_cumulative_cost_comparison.png or corrected_cost_distribution_comparison.png
+fig6_7_action_dist.pdf,Potentially stale or diagnostic figure; not generated from corrected final tables.,corrected_action_distribution_comparison.png
+fig6_7_action_dist.png,Potentially stale or diagnostic figure; not generated from corrected final tables.,corrected_action_distribution_comparison.png
+fig_edge_cumulative_cost.pdf,Non-final-performance figure; verify caption/source before manuscript use.,corrected_cumulative_cost_comparison.png or corrected_cost_distribution_comparison.png
+fig_edge_cumulative_cost.png,Non-final-performance figure; verify caption/source before manuscript use.,corrected_cumulative_cost_comparison.png or corrected_cost_distribution_comparison.png
+fig_edge_latency_distribution.pdf,Non-final-performance figure; verify caption/source before manuscript use.,corrected_edge_latency_distribution.png
+fig_edge_latency_distribution.png,Non-final-performance figure; verify caption/source before manuscript use.,corrected_edge_latency_distribution.png
+fig_edge_soc.pdf,Non-final-performance figure; verify caption/source before manuscript use.,corrected_soc_trajectory_comparison.png
+fig_edge_soc.png,Non-final-performance figure; verify caption/source before manuscript use.,corrected_soc_trajectory_comparison.png
+Figure_1.pdf,Non-final-performance figure; verify caption/source before manuscript use.,No direct replacement; verify manually.
+Figure_1.png,Non-final-performance figure; verify caption/source before manuscript use.,No direct replacement; verify manually.
+forensic_action_counts_same_window.png,Potentially stale or diagnostic figure; not generated from corrected final tables.,corrected_action_distribution_comparison.png
+forensic_cumulative_cost_same_window.png,Potentially stale or diagnostic figure; not generated from corrected final tables.,corrected_cumulative_cost_comparison.png or corrected_cost_distribution_comparison.png
+forensic_soc_same_window.png,Potentially stale or diagnostic figure; not generated from corrected final tables.,corrected_soc_trajectory_comparison.png
+nasa_power_monthly_generation_comparison.png,Non-final-performance figure; verify caption/source before manuscript use.,No direct replacement; verify manually.
+nasa_power_yearly_pv_generation.png,Non-final-performance figure; verify caption/source before manuscript use.,No direct replacement; verify manually.

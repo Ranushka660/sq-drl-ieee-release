@@ -1,0 +1,132 @@
+{
+  "project": {
+    "name": "SQ-DRL",
+    "seed": 42,
+    "results_dir": "results",
+    "models_dir": "models/checkpoints"
+  },
+  "data": {
+    "source": "NASA POWER",
+    "raw_power_csv": "data/raw/data.csv",
+    "processed_csv": "data/splits/train.csv",
+    "load_source": "Representative Residential Demand Profile",
+    "split_files": {
+      "train": "data/splits/train.csv",
+      "validation": "data/splits/validation.csv",
+      "test": "data/splits/test.csv"
+    },
+    "split": {
+      "train": [
+        [
+          0,
+          26304
+        ]
+      ],
+      "validation": [
+        [
+          0,
+          8760
+        ]
+      ],
+      "test": [
+        [
+          0,
+          8784
+        ]
+      ]
+    },
+    "variable_mapping": {
+      "ALLSKY_SFC_SW_DWN": "ghi",
+      "ALLSKY_SFC_SW_DNI": "dni",
+      "ALLSKY_SFC_SW_DIFF": "dhi",
+      "T2M": "air_temperature",
+      "RH2M": "relative_humidity",
+      "PS": "surface_pressure",
+      "WS10M": "wind_speed",
+      "SZA": "solar_zenith_angle"
+    }
+  },
+  "battery": {
+    "capacity_kwh": 10.0,
+    "max_charge_kw": 2.0,
+    "soc_min": 0.05,
+    "soc_max": 0.95,
+    "initial_soc": 0.5,
+    "charge_efficiency": 0.95,
+    "discharge_efficiency": 0.95,
+    "cycle_cost_rs_per_kwh": 0.25,
+    "ideal_mode": false
+  },
+  "environment": {
+    "episode_length": 168,
+    "reward_scale": 100.0,
+    "shield_penalty": 0.5,
+    "terminal_soc_constraint": true,
+    "terminal_soc_penalty_rs_per_soc": 500.0,
+    "max_solar_kw": 5.0,
+    "max_load_kw": 5.0,
+    "max_price_rs": 54.0
+  },
+  "demand": {
+    "profile_name": "Representative Residential Demand Profile",
+    "scenario": "nominal",
+    "scenarios": {
+      "low": 0.8,
+      "nominal": 1.0,
+      "high": 1.2
+    },
+    "max_household_demand_kw": 5.0,
+    "note": "Representative Sri Lanka residential demand shape with morning/evening peaks; scenarios scale magnitude while preserving shape."
+  },
+  "evaluation": {
+    "window_size": 720,
+    "window_label": "NASA POWER configurable long-horizon closed-loop windows",
+    "horizons_hours": {
+      "72h": 72,
+      "30d": 720,
+      "90d": 2160,
+      "180d": 4320,
+      "full_year": 8784
+    },
+    "window_starts": [
+      0,
+      720,
+      1440,
+      2160,
+      2880,
+      3600,
+      4320,
+      5040,
+      5760,
+      6480,
+      7200,
+      7920
+    ],
+    "full_test_horizon": true,
+    "seeds": [
+      0,
+      7,
+      21,
+      42,
+      99
+    ]
+  },
+  "currency": {
+    "lkr_per_usd": 320.31,
+    "rate_date": "2026-05 average",
+    "source": "Configurable; update from Central Bank of Sri Lanka indicative USD/LKR rate before final paper submission"
+  },
+  "deployment": {
+    "host": "0.0.0.0",
+    "port": 5000,
+    "edge_url": "http://192.168.1.211:5001",
+    "fp32_onnx": "models/fp32/sq_drl_agent.onnx",
+    "int8_onnx": "models/int8/sq_drl_agent_quantized.onnx",
+    "request_timeout_s": 5.0
+  },
+  "tariff": {
+    "off_peak_rs_per_kwh": 13.0,
+    "day_rs_per_kwh": 25.0,
+    "peak_rs_per_kwh": 54.0
+  }
+}

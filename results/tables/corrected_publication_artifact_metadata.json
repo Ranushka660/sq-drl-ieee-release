@@ -1,0 +1,39 @@
+{
+  "generated_at_unix": 1780422454.3703716,
+  "corrected_result_sources": [
+    "results/tables/final_evaluation_seeded_results.csv",
+    "results/tables/final_evaluation_summary.csv",
+    "results/tables/final_statistical_significance.csv"
+  ],
+  "ranking": [
+    {
+      "rank": 1,
+      "agent": "MPC",
+      "mean_cost_lkr": 36967.89257004852
+    },
+    {
+      "rank": 2,
+      "agent": "SQ-DRL PPO",
+      "mean_cost_lkr": 43701.345697773766
+    },
+    {
+      "rank": 3,
+      "agent": "Rule-Based",
+      "mean_cost_lkr": 44173.045642951816
+    },
+    {
+      "rank": 4,
+      "agent": "Soft-PPO",
+      "mean_cost_lkr": 45894.01725059006
+    },
+    {
+      "rank": 5,
+      "agent": "DQN",
+      "mean_cost_lkr": 65072.89795818619
+    }
+  ],
+  "stale_figure_audit": "results/tables/stale_figure_audit.csv",
+  "local_fp32_vs_int8_benchmark": "results/tables/local_fp32_vs_int8_benchmark.csv",
+  "local_fp32_vs_int8_note": "Local CPU ONNX benchmark completed. This is not a Raspberry Pi benchmark.",
+  "raspberry_pi_fp32_vs_int8_status": "not_executed: no running Raspberry Pi API/model-switching endpoint available in this session"
+}

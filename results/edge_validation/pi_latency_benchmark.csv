@@ -1,0 +1,2 @@
+n_calls,server_mean_ms,server_std_ms,server_p50_ms,server_p95_ms,server_p99_ms,server_min_ms,server_max_ms,rtt_mean_ms,rtt_std_ms,rtt_p50_ms,rtt_p95_ms,rtt_p99_ms,ram_used_mb,ram_total_mb,ram_pct,cpu_pct_during,model,quantization,action_charge_n,action_discharge_n,action_idle_n
+10000,0.8453,0.0971,0.8274,1.008,1.0883,0.5517,1.3917,32.3874,143.1111,30.6582,43.9337,45.3794,374.7,3788.8,9.9,0.0,sq_drl_agent_quantized.onnx,INT8 dynamic (QUInt8),10000,0,0

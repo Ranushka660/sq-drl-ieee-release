@@ -1,0 +1,94 @@
+# Cleanup Move Log
+
+## Files Moved
+- results/block-diagram.jpg -> results/figures/block-diagram.jpg
+- results/fig6_1_safe_ppo_72h.pdf -> results/figures/fig6_1_safe_ppo_72h.pdf
+- results/fig6_1_safe_ppo_72h.png -> results/figures/fig6_1_safe_ppo_72h.png
+- results/fig6_2_dqn_72h.pdf -> results/figures/fig6_2_dqn_72h.pdf
+- results/fig6_2_dqn_72h.png -> results/figures/fig6_2_dqn_72h.png
+- results/fig6_3_unsafe_ppo_ablation.pdf -> results/figures/fig6_3_unsafe_ppo_ablation.pdf
+- results/fig6_3_unsafe_ppo_ablation.png -> results/figures/fig6_3_unsafe_ppo_ablation.png
+- results/fig6_4_soc_comparison.pdf -> results/figures/fig6_4_soc_comparison.pdf
+- results/fig6_4_soc_comparison.png -> results/figures/fig6_4_soc_comparison.png
+- results/fig6_5_cost_bar.pdf -> results/figures/fig6_5_cost_bar.pdf
+- results/fig6_5_cost_bar.png -> results/figures/fig6_5_cost_bar.png
+- results/fig6_6_cumulative_cost.pdf -> results/figures/fig6_6_cumulative_cost.pdf
+- results/fig6_6_cumulative_cost.png -> results/figures/fig6_6_cumulative_cost.png
+- results/fig6_7_action_dist.pdf -> results/figures/fig6_7_action_dist.pdf
+- results/fig6_7_action_dist.png -> results/figures/fig6_7_action_dist.png
+- results/fig_edge_cumulative_cost.pdf -> results/figures/fig_edge_cumulative_cost.pdf
+- results/fig_edge_cumulative_cost.png -> results/figures/fig_edge_cumulative_cost.png
+- results/fig_edge_latency_distribution.pdf -> results/figures/fig_edge_latency_distribution.pdf
+- results/fig_edge_latency_distribution.png -> results/figures/fig_edge_latency_distribution.png
+- results/fig_edge_soc.pdf -> results/figures/fig_edge_soc.pdf
+- results/fig_edge_soc.png -> results/figures/fig_edge_soc.png
+- results/table_baseline_comparison.csv -> results/tables/table_baseline_comparison.csv
+- results/table_quantization_safety.csv -> results/tables/table_quantization_safety.csv
+- results/table_statistical_significance.config.json -> results/tables/table_statistical_significance.config.json
+- results/table_statistical_significance.csv -> results/tables/table_statistical_significance.csv
+- results/edge_closed_loop.config.json -> results/edge_validation/edge_closed_loop.config.json
+- results/edge_closed_loop.csv -> results/edge_validation/edge_closed_loop.csv
+- results/pi_latency_benchmark.csv -> results/edge_validation/pi_latency_benchmark.csv
+- results/efficiency_sensitivity.csv -> results/statistics/efficiency_sensitivity.csv
+- results/eval_all_agents_raw.config.json -> results/statistics/eval_all_agents_raw.config.json
+- results/eval_all_agents_raw.csv -> results/statistics/eval_all_agents_raw.csv
+- results/eval_all_agents_summary.csv -> results/statistics/eval_all_agents_summary.csv
+- results/fp32_vs_int8.csv -> results/statistics/fp32_vs_int8.csv
+- results/metrics_summary.json -> results/statistics/metrics_summary.json
+- results/quantization_safety.config.json -> results/statistics/quantization_safety.config.json
+- results/quantization_safety.csv -> results/statistics/quantization_safety.csv
+- train_agent.py -> scripts/train_agent.py
+- prepare_dataset.py -> scripts/prepare_dataset.py
+- pi_brain_server.py -> scripts/pi_brain_server.py
+- benchmark_pi_latency.py -> scripts/benchmark_pi_latency.py
+- run_baselines.py -> scripts/run_baselines.py
+
+## Files Archived
+- 2026-05-10-235018-this-session-is-being-continued-from-a-previous-c.txt -> archive/logs/2026-05-10-235018-this-session-is-being-continued-from-a-previous-c.txt
+- 2026-05-13-223248-this-session-is-being-continued-from-a-previous-c.txt -> archive/logs/2026-05-13-223248-this-session-is-being-continued-from-a-previous-c.txt
+- 2026-05-19-003858-this-session-is-being-continued-from-a-previous-c.txt -> archive/logs/2026-05-19-003858-this-session-is-being-continued-from-a-previous-c.txt
+- 2026-05-20-114706-this-session-is-being-continued-from-a-previous-c.txt -> archive/logs/2026-05-20-114706-this-session-is-being-continued-from-a-previous-c.txt
+- 2026-05-25-000036-this-session-is-being-continued-from-a-previous-c.txt -> archive/logs/2026-05-25-000036-this-session-is-being-continued-from-a-previous-c.txt
+- 2026-05-25-235653-this-session-is-being-continued-from-a-previous-c.txt -> archive/logs/2026-05-25-235653-this-session-is-being-continued-from-a-previous-c.txt
+- 2026-05-26-231800-this-session-is-being-continued-from-a-previous-c.txt -> archive/logs/2026-05-26-231800-this-session-is-being-continued-from-a-previous-c.txt
+- 2026-05-28-004420-this-session-is-being-continued-from-a-previous-c.txt -> archive/logs/2026-05-28-004420-this-session-is-being-continued-from-a-previous-c.txt
+- all_results_comparison.py -> archive/legacy_scripts/all_results_comparison.py
+- demo_video.py -> archive/legacy_scripts/demo_video.py
+- evaluate_all_agents.py -> archive/legacy_scripts/evaluate_all_agents.py
+- evaluate_efficiency_sensitivity.py -> archive/legacy_scripts/evaluate_efficiency_sensitivity.py
+- evaluate_fp32_vs_int8.py -> archive/legacy_scripts/evaluate_fp32_vs_int8.py
+- evaluate_unsafe_baseline.py -> archive/legacy_scripts/evaluate_unsafe_baseline.py
+- export_model.py -> archive/legacy_scripts/export_model.py
+- hil_simulation_ui_edge.py -> archive/legacy_scripts/hil_simulation_ui_edge.py
+- quantize_model.py -> archive/legacy_scripts/quantize_model.py
+- stat_test.py -> archive/legacy_scripts/stat_test.py
+- termina-test.py -> archive/legacy_scripts/termina-test.py
+- test_env.py -> archive/legacy_scripts/test_env.py
+- train_dqn_comparison.py -> archive/legacy_scripts/train_dqn_comparison.py
+- train_dqn_seeds.py -> archive/legacy_scripts/train_dqn_seeds.py
+- train_ppo_seeds.py -> archive/legacy_scripts/train_ppo_seeds.py
+- train_soft_ppo_seeds.py -> archive/legacy_scripts/train_soft_ppo_seeds.py
+- verify_stat_test.py -> archive/legacy_scripts/verify_stat_test.py
+- visualize_real_data.py -> archive/legacy_scripts/visualize_real_data.py
+- visualize_real_data_ploting_illusion.py -> archive/legacy_scripts/visualize_real_data_ploting_illusion.py
+- build_ieee_paper.py -> archive/experimental_scripts/build_ieee_paper.py
+- check_template.py -> archive/experimental_scripts/check_template.py
+- fix_formatting.py -> archive/experimental_scripts/fix_formatting.py
+- fix_format_issues.py -> archive/experimental_scripts/fix_format_issues.py
+- fix_reviewer_gaps.py -> archive/experimental_scripts/fix_reviewer_gaps.py
+- fix_technical.py -> archive/experimental_scripts/fix_technical.py
+- generate_lesp.py -> archive/experimental_scripts/generate_lesp.py
+- update_paper.py -> archive/experimental_scripts/update_paper.py
+- SoC_initial -> archive/temp/SoC_initial
+- sq-drl.zip -> archive/backups/sq-drl.zip
+
+## Files Deleted
+- __pycache__
+- sq_drl/__pycache__
+- sq_drl/baselines/__pycache__
+- sq_drl/deployment/__pycache__
+- sq_drl/env/__pycache__
+- sq_drl/evaluation/__pycache__
+- sq_drl/safety/__pycache__
+- sq_drl/statistics/__pycache__
+- sq_drl/utils/__pycache__

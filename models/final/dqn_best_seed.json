@@ -1,0 +1,13 @@
+{
+  "agent": "dqn",
+  "seed": 99,
+  "validation_split": "2019",
+  "n_validation_windows": 12,
+  "validation_cost_mean_lkr": 5642.071839048965,
+  "validation_cost_std_lkr": 250.74098224322634,
+  "validation_shield_mean": 0.0,
+  "validation_soc_violations": 0,
+  "validation_final_soc_mean": 0.21017543859649082,
+  "train_minutes": 10.0507,
+  "checkpoint": "models/final/dqn_seed_99.zip"
+}

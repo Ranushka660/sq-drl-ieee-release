@@ -1,0 +1,16 @@
+gymnasium
+numpy
+pandas
+scipy
+matplotlib
+tabulate
+requests
+flask
+psutil
+onnxruntime
+stable-baselines3[extra]
+shimmy
+torch
+torchvision
+torchaudio --index-url https://download.pytorch.org/whl/cu121
+pytest

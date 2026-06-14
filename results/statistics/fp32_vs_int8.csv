@@ -1,0 +1,10 @@
+metric,value
+n_states,8784
+agreements,8753
+agreement_pct,99.647086
+fp32_size_kb,19.75
+int8_size_kb,11.16
+size_reduction_pct,43.51
+Charge_agree_pct,100.0
+Discharge_agree_pct,98.5311
+Idle_agree_pct,99.8815

@@ -1,0 +1,4 @@
+agent,seed,validation_split,n_validation_windows,validation_cost_mean_lkr,validation_cost_std_lkr,validation_shield_mean,validation_soc_violations,validation_final_soc_mean,train_minutes,checkpoint
+sq_drl_ppo,21,2019,12,3848.999749984756,229.9429337358967,7.833333333333333,0,0.19175438596491168,19.1426,models/final/sq_drl_ppo_seed_21.zip
+soft_ppo,21,2019,12,3926.1608446455903,227.29440510262046,15.166666666666666,0,0.21100877192982403,18.9658,models/final/soft_ppo_seed_21.zip
+dqn,99,2019,12,5642.071839048965,250.74098224322634,0.0,0,0.21017543859649082,10.0507,models/final/dqn_seed_99.zip

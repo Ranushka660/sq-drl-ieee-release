@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset pipeline, please cite it using the metadata below."
+title: "SQ-DRL: Safe and Quantized Deep Reinforcement Learning for Real-Time Energy Management in Smart Microgrids on Edge Devices"
+type: software
+authors:
+  - given-names: Ranushka
+    family-names: Kalhara
+    affiliation: "Informatics Institute of Technology, Sri Lanka"
+    email: "ranushka.20233105@iit.ac.lk"
+  - given-names: Achala
+    family-names: Aponso
+    affiliation: "School of Electrical Engineering, Computing and Mathematical Sciences, Faculty of Science and Engineering, Curtin University, Bentley, WA 6102, Australia"
+    email: "achala.aponso@curtin.edu.au"
+  - given-names: Maninda
+    family-names: Edirisooriya
+    affiliation: "Department of Decision Sciences, University of Moratuwa, Moratuwa, Sri Lanka"
+    email: "manindaw@uom.lk"
+  - given-names: Guhanathan
+    family-names: Poravi
+    affiliation: "Department of Engineering, Informatics Institute of Technology, Sri Lanka"
+    email: "guhanathan.p@iit.ac.lk"
+  - given-names: Siyi
+    family-names: Hu
+    affiliation: "School of Electrical Engineering, Computing and Mathematical Sciences, Faculty of Science and Engineering, Curtin University, Bentley, WA 6102, Australia"
+    email: "siyi.hu@curtin.edu.au"
+version: "1.0.0"
+date-released: "2026-06-14"
+license: "MIT"
+keywords:
+  - deep reinforcement learning
+  - microgrid energy management
+  - safety shield
+  - quantization
+  - edge deployment
+  - Raspberry Pi
+  - NASA POWER
+abstract: "Research software and experimental artifacts for SQ-DRL, a safe and quantized deep reinforcement learning framework for real-time energy management in PV-battery smart microgrids on edge devices."

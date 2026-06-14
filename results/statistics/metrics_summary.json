@@ -1,0 +1,36 @@
+{
+  "evaluation_hours": 72,
+  "dataset_start_step": 4200,
+  "safe_ppo_sqdrl": {
+    "total_cost_rs": 1280.08,
+    "avg_hourly_cost_rs": 17.78,
+    "soc_violations": 0,
+    "shield_activations": 2,
+    "action_counts": {
+      "charge": 11,
+      "discharge": 16,
+      "idle": 45
+    }
+  },
+  "dqn_baseline": {
+    "total_cost_rs": 2883.41,
+    "avg_hourly_cost_rs": 40.05,
+    "soc_violations": 0,
+    "shield_activations": 0,
+    "action_counts": {
+      "charge": 3,
+      "discharge": 5,
+      "idle": 64
+    }
+  },
+  "cost_reduction_pct": 55.61,
+  "ablation_unsafe_ppo": {
+    "total_cost_rs": 1064.08,
+    "soc_violations": 33
+  },
+  "model_sizes_kb": {
+    "fp32_kb": 41.1,
+    "int8_kb": 24.9,
+    "size_reduction_pct": 39.4
+  }
+}

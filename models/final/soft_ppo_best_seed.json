@@ -1,0 +1,13 @@
+{
+  "agent": "soft_ppo",
+  "seed": 21,
+  "validation_split": "2019",
+  "n_validation_windows": 12,
+  "validation_cost_mean_lkr": 3926.1608446455903,
+  "validation_cost_std_lkr": 227.29440510262046,
+  "validation_shield_mean": 15.166666666666666,
+  "validation_soc_violations": 0,
+  "validation_final_soc_mean": 0.21100877192982403,
+  "train_minutes": 18.9658,
+  "checkpoint": "models/final/soft_ppo_seed_21.zip"
+}

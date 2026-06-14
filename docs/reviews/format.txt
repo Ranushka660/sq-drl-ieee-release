@@ -1,0 +1,384 @@
+IEEE Access Q1 Journal Formatting Review Report
+Manuscript Formatting Assessment
+
+The manuscript demonstrates substantial improvement and generally follows IEEE-style academic formatting. However, several formatting inconsistencies remain that should be corrected before submission to an IEEE Access Q1 journal. The following issues are categorized according to severity and submission impact.
+
+1. Incorrect Subsection Numbering (Critical Issue – Must Fix)
+Issue Description
+
+The manuscript contains incorrect subsection numbering throughout the document. Subsections currently appear in the following format:
+
+K. A. DESIGN PHILOSOPHY AND FRAMEWORK OVERVIEW
+
+L. B. PPO AGENT ARCHITECTURE
+
+Z. A. ECONOMIC RATIONALITY OF THE SAFETY COMPLIANCE COST
+
+This numbering style is not compliant with IEEE Access formatting standards.
+
+Why This Is Incorrect
+
+IEEE Access follows a hierarchical heading system:
+
+Main sections → Roman numerals
+(I, II, III, IV)
+Subsections → Alphabetical letters
+(A, B, C)
+Sub-subsections → Numeric notation
+(1), 2), 3))
+
+The manuscript currently combines two numbering systems simultaneously (e.g., “K. A.”, “L. B.”), suggesting formatting corruption caused by automatic multilevel numbering in Word.
+
+Reviewer Impact
+
+This issue creates the impression that the manuscript was not properly cleaned before submission and signals improper template handling.
+
+Required Correction
+
+Replace:
+
+K. A. DESIGN PHILOSOPHY AND FRAMEWORK OVERVIEW
+
+with:
+
+A. Design Philosophy and Framework Overview
+
+Similarly:
+
+L. B. PPO AGENT ARCHITECTURE
+
+should become:
+
+B. PPO Agent Architecture
+Recommended Fix
+
+Disable automatic multilevel numbering in Microsoft Word and manually apply IEEE Access heading formatting.
+
+2. Duplicate Figure Caption Numbering (Critical Issue – Must Fix)
+Issue Description
+
+Figure captions contain duplicated numbering.
+
+Current formatting example:
+
+FIGURE 1. Fig. 1. SQ-DRL runtime inference architecture.
+
+This issue occurs across multiple figures.
+
+Why This Is Incorrect
+
+IEEE Access templates automatically generate figure numbering:
+
+FIGURE 1.
+
+Therefore, manually adding:
+
+Fig. 1.
+
+inside the caption duplicates numbering.
+
+Reviewer Impact
+
+This formatting style resembles a thesis or conference-paper conversion rather than a journal manuscript prepared using the IEEE Access template.
+
+Required Correction
+
+Incorrect:
+
+FIGURE 1. Fig. 1. SQ-DRL runtime inference architecture.
+
+Correct:
+
+FIGURE 1. SQ-DRL runtime inference architecture.
+
+The same correction should be applied to all figures (Figure 1–Figure 8).
+
+3. Header/Footer Formatting Not IEEE Access Compliant (Critical Issue – Must Fix)
+Issue Description
+
+The manuscript pages currently display:
+
+VOLUME 01, 2026
+Why This Is Incorrect
+
+IEEE Access submission templates generally retain official template placeholders until final production. Manual “Volume 01, 2026” formatting appears unfinished and inconsistent with IEEE submission formatting.
+
+Reviewer Impact
+
+This creates the impression of manual template editing and incomplete formatting preparation.
+
+Recommended Fix
+
+Use the official IEEE Access template without modifying default headers and footers manually.
+
+4. Equation Formatting Appears Partially Text-Based (Major Issue)
+Issue Description
+
+Several mathematical expressions appear as plain text rather than professionally typeset equations.
+
+Examples:
+
+0.05 <= SoC_t <= 0.95
+r_t(theta) = pi_theta(a_t | s_t)
+Why This Is Incorrect
+
+IEEE Access expects equations to be:
+
+professionally typeset
+center aligned
+mathematically formatted
+italicized variables
+consistently numbered
+
+Plain-text equations reduce visual professionalism.
+
+Reviewer Impact
+
+The manuscript may appear closer to a technical report than a journal-ready paper.
+
+Required Correction
+
+All equations should be recreated using:
+
+Microsoft Word Equation Editor
+
+or
+
+LaTeX equation formatting
+
+For example:
+
+Instead of:
+
+0.05 <= SoC_t <= 0.95
+
+use properly rendered mathematical notation.
+
+5. Unicode/Encoding Artifacts Present (Major Issue – Must Fix)
+Issue Description
+
+Several formatting corruption symbols appear within the manuscript.
+
+Examples include:
+
+manufacturer￾recommended
+SQ￾DRL
+Rule￾Based
+Why This Is Incorrect
+
+These symbols indicate Unicode corruption or copy-paste formatting problems.
+
+Possible causes include:
+
+PDF conversion errors
+hidden formatting characters
+copied symbols from external sources
+Reviewer Impact
+
+Encoding artifacts reduce document professionalism and may raise concerns regarding manuscript preparation quality.
+
+Required Correction
+
+Search the document for corrupted symbols and manually replace them.
+
+Examples:
+
+Incorrect:
+
+Rule￾Based
+
+Correct:
+
+Rule-Based
+
+Incorrect:
+
+manufacturer￾recommended
+
+Correct:
+
+manufacturer-recommended
+6. Table Formatting and Cell Overflow Issues (Major Issue)
+Issue Description
+
+Several tables contain broken formatting where values split across lines.
+
+Example:
+
+Current display:
+
+1,474.1
+3
+
+instead of:
+
+1,474.13
+
+Additionally, labels are awkwardly wrapped:
+
+Rule￾Based
+Why This Is Incorrect
+
+IEEE Access tables should:
+
+fit cleanly within margins
+avoid broken numeric values
+preserve readability
+maintain alignment consistency
+Reviewer Impact
+
+Crowded tables reduce readability and can appear visually unprofessional.
+
+Recommended Fix
+
+Adjust:
+
+column widths
+font size
+cell spacing
+table layout
+
+Use abbreviated headers when necessary.
+
+7. Figure Captions Are Overly Long (Moderate Issue)
+Issue Description
+
+Some figure captions contain excessive explanatory detail.
+
+Example:
+
+Figure captions include:
+
+results discussion
+performance metrics
+interpretation
+
+instead of only figure description.
+
+Why This Is Incorrect
+
+IEEE Access captions should briefly explain:
+
+what the reader is observing
+
+Interpretation should remain in the manuscript body.
+
+Recommended Fix
+
+Move quantitative discussion into Results section text.
+
+Keep captions concise.
+
+Example:
+
+Instead of:
+
+Battery SoC oscillates within the 5%–95% safety envelope...
+Total grid cost...
+Shield activations...
+
+Use:
+
+Battery SoC trajectory for SQ-DRL during the 72-hour evaluation window.
+8. Raw URL Formatting in Body Text (Moderate Issue)
+Issue Description
+
+A raw GitHub URL appears directly in paragraph text.
+
+Example:
+
+https://github.com/Ranu660/sq-drl-microgrid
+Why This Is Incorrect
+
+Raw URLs interrupt visual flow and appear unpolished in journal formatting.
+
+Recommended Fix
+
+Replace with formal wording:
+
+The implementation is publicly available in the project repository.
+
+Then include the repository URL in:
+
+Data Availability Statement
+Reference list
+Footnote
+9. Overuse of Full-Capitalization in Subsection Titles (Minor Issue)
+Issue Description
+
+Subsection titles appear in all capital letters.
+
+Example:
+
+THE ARCHITECTURAL DECOUPLING PRINCIPLE
+Why This Is Suboptimal
+
+IEEE Access subsection formatting typically follows:
+
+Title Case
+
+rather than all caps.
+
+Recommended Correction
+
+Replace:
+
+THE ARCHITECTURAL DECOUPLING PRINCIPLE
+
+with:
+
+The Architectural Decoupling Principle
+10. Excessively Dense Paragraph Formatting (Moderate Issue)
+Issue Description
+
+Several sections contain very long paragraph blocks with multiple ideas compressed together.
+
+Why This Is Problematic
+
+Dense formatting increases reviewer fatigue and reduces readability.
+
+Recommended Fix
+
+Split paragraphs into:
+
+technical finding
+interpretation
+implication
+
+Shorter paragraph blocks improve readability and presentation quality.
+
+11. Inconsistent Dash and Range Formatting (Minor Issue)
+Issue Description
+
+The manuscript inconsistently mixes:
+
+hyphen (-)
+en dash (–)
+em dash (—)
+
+Examples include:
+
+0.05—0.95
+22:00–05:30
+FP32—INT8
+Recommended Fix
+
+Apply one consistent formatting convention throughout the manuscript.
+
+Overall Formatting Verdict
+Current IEEE Access Formatting Compliance
+
+Approximately 85% compliant
+
+Mandatory Corrections Before Submission
+Subsection numbering
+Figure caption duplication
+Header/footer cleanup
+Unicode artifacts
+Strongly Recommended Corrections
+Equation formatting
+Table overflow issues
+Long captions
+Paragraph density
+
+After these revisions, the manuscript would be close to IEEE Access Q1 submission-ready formatting standards.

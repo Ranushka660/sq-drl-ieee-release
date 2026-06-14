@@ -1,0 +1,6 @@
+agent,seed,episodes,avg_reward,avg_violations,train_min
+Soft-PPO,0,2980,-23.032145,12.17,16.82
+Soft-PPO,7,2979,-20.990494,11.5,17.12
+Soft-PPO,21,2975,-22.428091,12.41,17.35
+Soft-PPO,42,2938,-22.066813,12.33,17.16
+Soft-PPO,99,3036,-21.556152,12.63,17.17

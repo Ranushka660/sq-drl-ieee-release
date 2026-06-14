@@ -1,0 +1,13 @@
+{
+  "agent": "sq_drl_ppo",
+  "seed": 21,
+  "validation_split": "2019",
+  "n_validation_windows": 12,
+  "validation_cost_mean_lkr": 3848.999749984756,
+  "validation_cost_std_lkr": 229.9429337358967,
+  "validation_shield_mean": 7.833333333333333,
+  "validation_soc_violations": 0,
+  "validation_final_soc_mean": 0.19175438596491168,
+  "train_minutes": 19.1426,
+  "checkpoint": "models/final/sq_drl_ppo_seed_21.zip"
+}
